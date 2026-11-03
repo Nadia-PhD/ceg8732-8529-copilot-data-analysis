@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "docs": {
+      "type": "local",
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"],
+      "tools": ["*"]
+    }
+  }
+}

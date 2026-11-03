@@ -1,0 +1,20 @@
+{
+  "name": "Copilot data analysis lab",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-toolsai.jupyter",
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ]
+    }
+  },
+  "onCreateCommand": "pip install -r requirements.txt && npm install -g @github/copilot",
+  "postStartCommand": "echo 'Ready: Python, Jupyter, pandas, geopandas and the Copilot CLI. Open a notebook in starter/ and click Run All.'"
+}
